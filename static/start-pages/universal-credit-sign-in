@@ -8,6 +8,17 @@
     "content": [
         {
             "kind": "paragraph",
+            "text": "Universal Credit sign in is currently unavailable. Regular benefit and pension payments are not affected and will be paid as normal. If you need to conact us, please contact the Universal Credit helpline.",
+            "links": [{
+                "text": "More information on the issue",
+                "href": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+            }, {
+                "text": "Universal Credit helpline details",
+                "href": "https://www.gov.uk/universal-credit/how-to-claim#help-with-your-claim"
+            }]
+        },
+        {
+            "kind": "paragraph",
             "text": "Sign in to your Universal Credit account to:",
             "links": []
         },
