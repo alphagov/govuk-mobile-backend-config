@@ -1,5 +1,5 @@
 [metadata]
-configVersion = "0.0.93"
+configVersion = "0.0.94"
 
 [environments.production.ios]
 chatPollIntervalSeconds = 1
@@ -133,6 +133,8 @@ dvlaUrls = {
     addCategoriesToLicence = "https://www.gov.uk/adding-higher-categories-to-your-driving-licence"
     reapplyForLicenceHealthCondition = "https://www.gov.uk/reapply-driving-licence-health-condition"
     endorsements = "https://driver-and-vehicles-account.service.gov.uk/driver_details?locale=en#Endorsements"
+    disqualifications = "https://www.gov.uk/driving-disqualifications"
+    disqualificationUntilTest ="https://www.gov.uk/driving-disqualifications/disqualification-until-test-pass-or-extended-test-pass"
 }
 promoBanners = []
 
@@ -196,5 +198,7 @@ dvlaUrls = {
     addCategoriesToLicence = "https://www.gov.uk/adding-higher-categories-to-your-driving-licence"
     reapplyForLicenceHealthCondition = "https://www.gov.uk/reapply-driving-licence-health-condition"
     endorsements = "https://driver-and-vehicles-account.service.gov.uk/driver_details?locale=en#Endorsements"
+    disqualifications = "https://www.gov.uk/driving-disqualifications"
+    disqualificationUntilTest ="https://www.gov.uk/driving-disqualifications/disqualification-until-test-pass-or-extended-test-pass"
 }
 promoBanners = []
